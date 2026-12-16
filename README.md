@@ -3,7 +3,7 @@
 A single page answering five technical and business questions put by a prospective investor,
 with the evidence behind each answer and, where there is none, a plain statement of that.
 
-**Live:** https://mayasss-gif.github.io/BiRAGAS-Investor-Questions/
+**Live:** https://mayasss-gif.github.io/BiRAGAS_Response_Animated_v2/
 
 ## What is on it
 
